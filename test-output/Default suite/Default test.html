@@ -1,0 +1,338 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>9/12/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Jul 31 11:47:24 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>127 seconds (127693 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Boarding Point&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1295501718", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1295501718'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Boarding Point&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate business rules prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1010091153", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1010091153'><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Phone Number&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1460729685", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1460729685'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Phone Number&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div></td>
+<td>1</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Dropping Point&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1253140795", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1253140795'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.toLowerCase()&quot; because &quot;gender&quot; is null
+	at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+	at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+	at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+	at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+	at ✽.I enter ticket details with missing &quot;Dropping Point&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Check-In Date&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1402852048", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1402852048'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Check-In Date&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div></td>
+<td>1</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.AssertionError: Form should not submit with missing field. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingError(HotelBookingSteps.java:86)
+	at ✽.I should see an error or the form should not submit for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace113211374", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace113211374'><pre>java.lang.AssertionError: Form should not submit with missing field. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingError(HotelBookingSteps.java:86)
+	at ✽.I should see an error or the form should not submit for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:14)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Check-Out Date&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1055294327", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1055294327'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Check-Out Date&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div></td>
+<td>1</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Phone Number&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace826884252", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace826884252'><pre>java.lang.NullPointerException: Cannot invoke &quot;String.isEmpty()&quot; because the return value of &quot;java.util.Map.get(Object)&quot; is null
+	at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+	at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+	at ✽.I enter hotel details with missing &quot;Phone Number&quot;(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+</pre></div></td>
+<td>1</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate business rules prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1532216261", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1532216261'><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate business rules prevent submission", "Hotel Booking"</td>
+<td><div><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2065510245", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2065510245'><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+	at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate business rules prevent submission", "Ticket Booking"</td>
+<td><div><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+	at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1029577603", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1029577603'><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+	at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+</pre></div></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate business rules prevent submission", "Ticket Booking"</td>
+<td><div><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+	at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1139105019", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1139105019'><pre>java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+	at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+</pre></div></td>
+<td>3</td>
+<td>runners.TestRunner@26794848</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Book a hotel with valid details", "Hotel Booking"</td>
+<td></td>
+<td>5</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td></td>
+<td>13</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Ticket Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Book a ticket with valid details", "Ticket Booking"</td>
+<td></td>
+<td>2</td>
+<td>runners.TestRunner@26794848</td></tr>
+<tr>
+<td title='runners.TestRunner.runScenario()'><b>runScenario</b><br>Test class: runners.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Validate mandatory fields prevent submission", "Hotel Booking"</td>
+<td></td>
+<td>12</td>
+<td>runners.TestRunner@26794848</td></tr>
+</table><p>
+</body>
+</html>

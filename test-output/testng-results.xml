@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="21" passed="9" failed="12" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-31T11:47:24 IST" name="Default suite" finished-at="2025-07-31T11:49:32 IST" duration-ms="127693">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-07-31T11:47:24 IST" name="Default test" finished-at="2025-07-31T11:49:32 IST" duration-ms="127693">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:47:24 IST" name="setUpClass" finished-at="2025-07-31T11:47:25 IST" duration-ms="571" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@1ea6446b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:47:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:47:30 IST" duration-ms="5001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Book a hotel with valid details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:47:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:47:43 IST" duration-ms="13069" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:47:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:47:56 IST" duration-ms="12869" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:47:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:09 IST" duration-ms="12762" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:09 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:10 IST" duration-ms="1837" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null
+at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+at ✽.I enter hotel details with missing "Phone Number"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:12 IST" duration-ms="1930" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null
+at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+at ✽.I enter hotel details with missing "Check-In Date"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:14 IST" duration-ms="1863" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.isEmpty()" because the return value of "java.util.Map.get(Object)" is null
+at stepdefinitions.HotelBookingSteps.fillHotelForm(HotelBookingSteps.java:51)
+at stepdefinitions.HotelBookingSteps.enterHotelDetailsWithMissingField(HotelBookingSteps.java:35)
+at ✽.I enter hotel details with missing "Check-Out Date"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:14 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:17 IST" duration-ms="2995" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Form should not submit with missing field. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Form should not submit with missing field. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.HotelBookingSteps.verifyHotelBookingError(HotelBookingSteps.java:86)
+at ✽.I should see an error or the form should not submit for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:14)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:20 IST" duration-ms="2834" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate business rules prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Business rule violation should block submission. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:20 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:23 IST" duration-ms="2895" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate business rules prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Business rule violation should block submission. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:23 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:26 IST" duration-ms="2994" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate business rules prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Hotel Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Business rule violation should block submission. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.HotelBookingSteps.verifyHotelBookingBusinessRuleError(HotelBookingSteps.java:93)
+at ✽.I should see an error or the form should not submit due to business rule for hotel booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/hotel_booking.feature:31)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:28 IST" duration-ms="2576" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Book a ticket with valid details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:41 IST" duration-ms="12760" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:54 IST" duration-ms="12854" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:56 IST" duration-ms="2331" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.toLowerCase()" because "gender" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.toLowerCase()" because "gender" is null
+at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+at ✽.I enter ticket details with missing "Boarding Point"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:48:58 IST" duration-ms="2022" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.toLowerCase()" because "gender" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.toLowerCase()" because "gender" is null
+at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+at ✽.I enter ticket details with missing "Dropping Point"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:48:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:49:11 IST" duration-ms="12783" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:49:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:49:24 IST" duration-ms="12871" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:49:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:49:26 IST" duration-ms="1786" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate mandatory fields prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "String.toLowerCase()" because "gender" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "String.toLowerCase()" because "gender" is null
+at pages.TicketBookingPage.selectGender(TicketBookingPage.java:81)
+at pages.TicketBookingPage.fillForm(TicketBookingPage.java:109)
+at stepdefinitions.TicketBookingSteps.fillTicketForm(TicketBookingSteps.java:46)
+at stepdefinitions.TicketBookingSteps.enterTicketDetailsWithMissingField(TicketBookingSteps.java:35)
+at ✽.I enter ticket details with missing "Phone Number"(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:12)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:49:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:49:29 IST" duration-ms="3240" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate business rules prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Business rule violation should block submission. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:49:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-31T11:49:32 IST" duration-ms="2700" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate business rules prevent submission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Ticket Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Business rule violation should block submission. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Business rule violation should block submission. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at stepdefinitions.TicketBookingSteps.verifyTicketBookingBusinessRuleError(TicketBookingSteps.java:84)
+at ✽.I should see an error or the form should not submit due to business rule for ticket booking(file:///C:/Selenium/Practice/BookingAutomation/src/test/resources/features/ticket_booking.feature:31)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@26794848]" started-at="2025-07-31T11:49:32 IST" name="tearDownClass" finished-at="2025-07-31T11:49:32 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
